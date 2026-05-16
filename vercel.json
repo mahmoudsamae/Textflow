@@ -1,0 +1,21 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "buildCommand": "next build",
+  "installCommand": "npm install --legacy-peer-deps",
+  "regions": ["fra1"],
+  "functions": {
+    "src/app/api/generate/route.ts": {
+      "maxDuration": 30
+    },
+    "src/app/api/stripe/webhook/route.ts": {
+      "maxDuration": 30
+    },
+    "src/app/api/stripe/checkout/route.ts": {
+      "maxDuration": 15
+    },
+    "src/app/api/user/sync/route.ts": {
+      "maxDuration": 15
+    }
+  }
+}
