@@ -201,7 +201,7 @@ function DashboardMockup() {
                 </div>
                 <p className="mt-2 text-xs leading-relaxed text-slate-700">
                   „Das beste Brot in München! Die Brötchen am Sonntagmorgen sind
-                  ein Traum. Sehr freundliches Personal."
+                  ein Traum. Sehr freundliches Personal.“
                 </p>
               </div>
 
@@ -622,7 +622,7 @@ function Testimonials() {
             >
               <Quote className="h-8 w-8 text-blue-400/40" />
               <blockquote className="mt-3 flex-1 text-sm leading-relaxed text-slate-200">
-                „{t.quote}"
+                „{t.quote}“
               </blockquote>
               <figcaption className="mt-6 flex items-center gap-3">
                 <div
